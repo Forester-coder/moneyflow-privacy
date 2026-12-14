@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MoneyFlow – Politique de confidentialité / Privacy Policy</title>
-<meta name="description" content="MoneyFlow ne collecte aucune donnée : tout reste sur votre téléphone. / MoneyFlow collects no data: everything stays on your phone.">
+<meta name="description" content="Le développeur de MoneyFlow ne reçoit aucune de vos données. / The MoneyFlow developer receives none of your data.">
 <style>
   :root {
     color-scheme: light dark;
@@ -50,12 +50,13 @@
 <!-- ═════════════════════════ FRANÇAIS ═════════════════════════ -->
 <article id="fr" lang="fr">
   <h1>Politique de confidentialité de MoneyFlow</h1>
-  <p class="meta">Dernière mise à jour : 25 novembre 2026</p>
+  <p class="meta">Dernière mise à jour : 12 décembre 2026</p>
 
   <div class="summary">
-    <p><strong>En bref.</strong> MoneyFlow n'a pas de compte, pas de serveur, pas de publicité et ne
-    suit pas votre utilisation. Vos données financières restent sur votre téléphone. Elles n'en sortent
-    que si vous exportez ou sauvegardez vous-même un fichier.</p>
+    <p><strong>En bref.</strong> MoneyFlow n'a pas de compte MoneyFlow, pas de serveur, pas de publicité et ne
+    suit pas votre utilisation. Vos données financières restent sur votre appareil. Elles n'en sortent
+    que si vous exportez ou sauvegardez un fichier, ou si vous mettez en place la sauvegarde sur votre propre
+    Google Drive. Le développeur ne les reçoit jamais.</p>
   </div>
 
   <h2>1. Qui est responsable</h2>
@@ -66,15 +67,16 @@
   <p>Pour fonctionner, l'application enregistre ce que vous y entrez : transactions, comptes (portefeuilles),
   catégories, budgets, objectifs, dettes, opérations récurrentes, modèles, prénom du profil, réglages,
   et, si vous les ajoutez, des photos de justificatifs.</p>
-  <p>Ces données sont stockées <strong>uniquement sur votre appareil</strong>, dans l'espace privé de
-  l'application. Le développeur n'y a pas accès, car elles ne lui sont jamais transmises.</p>
+  <p>Ces données sont enregistrées <strong>sur votre appareil</strong>, dans l'espace de l'application.
+  Les copies que vous en faites sont décrites aux points 5 et 6. Le développeur n'y a pas accès, car elles ne lui
+  sont jamais transmises.</p>
 
   <h2>3. Ce que nous ne faisons pas</h2>
   <ul>
-    <li>L'application <strong>ne demande pas la permission d'accéder à Internet</strong> : elle ne peut pas envoyer de données sur un réseau.</li>
-    <li>Aucun compte, aucune inscription.</li>
+    <li>L'application <strong>n'utilise Internet que pour la sauvegarde sur Google Drive</strong>, si vous connectez un compte (point 6).</li>
+    <li>Aucun compte MoneyFlow, aucune inscription. Connecter un compte Google est facultatif.</li>
     <li>Aucune publicité, aucun outil de mesure d'audience, aucun rapport de plantage envoyé par l'application.</li>
-    <li>Aucune donnée n'est vendue, partagée ou transmise à des tiers par l'application.</li>
+    <li>Aucune donnée n'est vendue ni partagée avec des tiers. Le seul envoi fait par l'application est celui de vos sauvegardes vers votre propre Google Drive, si vous le mettez en place.</li>
     <li>Aucun accès à votre position, vos contacts, votre micro, ni à votre identifiant publicitaire.</li>
   </ul>
   <p>À noter : Google Play, lui, peut recueillir des informations techniques (installations, plantages)
@@ -87,6 +89,7 @@
     <li><strong>Notifications</strong> : pour vos rappels (alertes de budget, rappel quotidien, échéances). Elles sont programmées sur l'appareil, sans serveur.</li>
     <li><strong>Démarrage de l'appareil</strong> : pour reprogrammer ces rappels après un redémarrage.</li>
     <li><strong>Vibration</strong> : pour le retour tactile.</li>
+    <li><strong>Internet</strong> : pour la sauvegarde sur Google Drive uniquement.</li>
   </ul>
   <p>Les photos sont choisies avec le sélecteur ou l'appareil photo d'Android : MoneyFlow ne demande pas d'accès général à vos photos ni à votre stockage.</p>
 
@@ -97,50 +100,65 @@
     <li>Ces fichiers sont créés dans un dossier temporaire de l'application, vidé à chaque démarrage.</li>
     <li><strong>Une sauvegarde contient toutes vos données en clair (non chiffrées)</strong> et, pour la sauvegarde complète, vos photos. Le code PIN n'y est pas inclus. Ne la partagez qu'avec des personnes de confiance.</li>
     <li>La restauration d'une sauvegarde ne lit que le fichier que vous choisissez.</li>
+    <li><strong>Sauvegarde sur Google Drive</strong> : voir le point 6.</li>
   </ul>
 
-  <h2>6. Sécurité</h2>
+  <h2>6. La sauvegarde sur Google Drive (facultative)</h2>
+  <ul>
+    <li>Elle ne fait rien tant que vous n'avez pas connecté un compte Google. Elle existe sur Android et Windows.</li>
+    <li><strong>Ce qui est envoyé</strong> : la sauvegarde complète (toutes vos données et vos photos), directement de votre appareil à votre Google Drive, par une connexion chiffrée (HTTPS). Rien ne passe par un serveur du développeur, qui ne reçoit ni vos données ni votre compte.</li>
+    <li><strong>Ce que l'application peut voir</strong> : l'autorisation demandée (<code>drive.file</code>) lui permet de créer et de gérer uniquement les fichiers qu'elle a créés. Elle ne voit pas le reste de votre Drive.</li>
+    <li><strong>Informations sur le compte</strong> : l'application lit l'adresse e-mail du compte pour vous l'afficher. Elle reste sur l'appareil, avec les réglages de Google Drive. Sur Windows, l'autorisation durable y est gardée chiffrée par Windows ; sur Android, elle est gérée par les services Google.</li>
+    <li><strong>Les sauvegardes sur Drive ne sont pas chiffrées par MoneyFlow</strong> : toute personne qui accède à votre compte Google peut les lire. Le code PIN n'y est pas inclus.</li>
+    <li><strong>Sauvegarde automatique</strong> : désactivée au départ. Si vous l'activez, elle part à l'ouverture de l'application, chaque jour ou chaque semaine. Les 7 dernières sauvegardes automatiques de l'appareil sont gardées ; les plus anciennes vont dans la corbeille de Drive.</li>
+    <li><strong>Arrêter</strong> : « Se déconnecter » dans l'application (ou « Tout effacer ») arrête l'accès depuis cet appareil ; vos autres appareils restent connectés. Pour retirer l'accès de MoneyFlow sur tous vos appareils : la page <a href="https://myaccount.google.com/permissions">des accès de votre compte Google</a>, aussi proposée dans l'application. Les fichiers déjà envoyés restent dans votre Drive tant que vous ne les supprimez pas.</li>
+    <li>L'utilisation par MoneyFlow des informations reçues des API Google respecte la <a href="https://developers.google.com/terms/api-services-user-data-policy">politique relative aux données utilisateur des services d'API Google</a>, y compris les exigences d'utilisation limitée. Le stockage dans Drive relève de la <a href="https://policies.google.com/privacy">politique de Google</a>.</li>
+  </ul>
+
+  <h2>7. Sécurité</h2>
   <ul>
     <li>Le code PIN (4 à 6 chiffres) n'est jamais enregistré tel quel : seule son empreinte calculée avec un sel aléatoire (PBKDF2) est conservée. Les essais successifs sont ralentis après plusieurs erreurs.</li>
     <li>Quand un code PIN est actif, les captures d'écran et l'aperçu dans la liste des applications récentes sont bloqués.</li>
     <li>L'icône en forme d'œil masque les montants à l'écran.</li>
-    <li>La sauvegarde automatique Android (Google) et le transfert d'appareil sont désactivés pour cette application : vos données financières ne partent pas vers votre compte Google.</li>
+    <li>La sauvegarde automatique d'Android (Google) et le transfert d'appareil sont désactivés pour cette application : rien ne part vers votre compte Google en dehors de la sauvegarde du point 6, que vous mettez en place vous-même.</li>
     <li><strong>Limite à connaître :</strong> le code PIN verrouille l'accès à l'application, mais le fichier de données lui-même n'est pas chiffré. Sur un appareil rooté, ou par une extraction physique, il pourrait être lu. Protégez votre téléphone avec un verrouillage d'écran.</li>
   </ul>
 
-  <h2>7. Conservation et suppression</h2>
+  <h2>8. Conservation et suppression</h2>
   <ul>
     <li>Vos données restent sur l'appareil tant que vous ne les supprimez pas.</li>
     <li><strong>Tout effacer</strong> : dans Réglages, l'action « Tout effacer » supprime les données, les photos et les réglages.</li>
-    <li>Désinstaller l'application supprime aussi ses données.</li>
+    <li>Sur Android, désinstaller l'application supprime aussi ses données. Sur Windows, elles restent dans le dossier <code>%APPDATA%\ApplicationFlow\MoneyFlow</code> tant que vous ne le supprimez pas.</li>
     <li>Une photo retirée d'une transaction reste 30 jours dans une corbeille interne de l'application, puis est supprimée définitivement.</li>
-    <li>Les sauvegardes et exports que vous avez envoyés ailleurs restent chez leur destinataire : c'est à vous de les supprimer.</li>
+    <li>Les sauvegardes et exports que vous avez envoyés ailleurs, y compris sur Google Drive, y restent : c'est à vous de les supprimer.</li>
   </ul>
 
-  <h2>8. Vos droits</h2>
+  <h2>9. Vos droits</h2>
   <p>Le développeur ne détenant aucune de vos données, il n'a rien à consulter, corriger ou effacer à votre place :
   vous gardez le contrôle total, directement dans l'application (modifier, exporter, supprimer).
   Pour toute question, écrivez à l'adresse de contact ci-dessus.</p>
 
-  <h2>9. Enfants</h2>
+  <h2>10. Enfants</h2>
   <p>MoneyFlow n'est pas destinée aux enfants et ne collecte aucune donnée sur personne, quel que soit l'âge.</p>
 
-  <h2>10. Modifications</h2>
-  <p>Si cette politique change (par exemple si une fonction en ligne est ajoutée un jour), la nouvelle version
-  sera publiée à cette adresse avec une nouvelle date, et l'application ne traitera pas vos données différemment sans que cela soit clairement annoncé.</p>
+  <h2>11. Modifications</h2>
+  <p>Si cette politique change (par exemple si une nouvelle fonction en ligne est ajoutée), la nouvelle version
+  sera publiée à cette adresse avec une nouvelle date, et l'application ne traitera pas vos données différemment sans que cela soit clairement annoncé.
+  Version du 5 décembre 2026 : ajout de la sauvegarde facultative sur Google Drive.</p>
 
-  <h2>11. Contact</h2>
+  <h2>12. Contact</h2>
   <p><a href="mailto:tsafackforester@gmail.com">tsafackforester@gmail.com</a></p>
 </article>
 
 <!-- ═════════════════════════ ENGLISH ═════════════════════════ -->
 <article id="en" lang="en">
   <h1>MoneyFlow Privacy Policy</h1>
-  <p class="meta">Last updated: November 25, 2026</p>
+  <p class="meta">Last updated: December 12, 2026</p>
 
   <div class="summary">
-    <p><strong>In short.</strong> MoneyFlow has no account, no server, no ads and does not track how you use it.
-    Your financial data stays on your phone. It only leaves if you export or back up a file yourself.</p>
+    <p><strong>In short.</strong> MoneyFlow has no MoneyFlow account, no server, no ads and does not track how you use it.
+    Your financial data stays on your device. It only leaves if you export or back up a file, or if you set up backup
+    to your own Google Drive. The developer never receives it.</p>
   </div>
 
   <h2>1. Who is responsible</h2>
@@ -151,15 +169,15 @@
   <p>To work, the app stores what you enter: transactions, accounts (wallets), categories, budgets, goals,
   debts, recurring transactions, templates, your profile's first name, settings and, if you add them,
   photos of receipts.</p>
-  <p>This data is stored <strong>only on your device</strong>, in the app's private storage. The developer
-  cannot access it, because it is never sent to them.</p>
+  <p>This data is stored <strong>on your device</strong>, in the app's storage. The copies you make of it are
+  described in sections 5 and 6. The developer cannot access it, because it is never sent to them.</p>
 
   <h2>3. What we do not do</h2>
   <ul>
-    <li>The app <strong>does not request the Internet permission</strong>: it cannot send data over a network.</li>
-    <li>No account, no sign-up.</li>
+    <li>The app <strong>only uses the Internet for backup to Google Drive</strong>, if you connect an account (section 6).</li>
+    <li>No MoneyFlow account, no sign-up. Connecting a Google account is optional.</li>
     <li>No ads, no analytics, no crash reports sent by the app.</li>
-    <li>No data is sold, shared or transmitted to third parties by the app.</li>
+    <li>No data is sold or shared with third parties. The only upload the app makes is that of your backups to your own Google Drive, if you set it up.</li>
     <li>No access to your location, contacts, microphone or advertising ID.</li>
   </ul>
   <p>Note: Google Play itself may collect technical information (installs, crashes) depending on your
@@ -172,6 +190,7 @@
     <li><strong>Notifications</strong>: for your reminders (budget alerts, daily reminder, due dates). They are scheduled on the device, with no server.</li>
     <li><strong>Device startup</strong>: to reschedule these reminders after a restart.</li>
     <li><strong>Vibration</strong>: for haptic feedback.</li>
+    <li><strong>Internet</strong>: for backup to Google Drive only.</li>
   </ul>
   <p>Photos are picked with Android's picker or camera: MoneyFlow does not ask for general access to your photos or storage.</p>
 
@@ -182,39 +201,53 @@
     <li>These files are created in a temporary app folder, emptied at every launch.</li>
     <li><strong>A backup contains all your data unencrypted</strong> and, for the full backup, your photos. The PIN is not included. Only share it with people you trust.</li>
     <li>Restoring a backup only reads the file you choose.</li>
+    <li><strong>Backup to Google Drive</strong>: see section 6.</li>
   </ul>
 
-  <h2>6. Security</h2>
+  <h2>6. Backup to Google Drive (optional)</h2>
+  <ul>
+    <li>It does nothing until you connect a Google account. It is available on Android and Windows.</li>
+    <li><strong>What is uploaded</strong>: the full backup (all your data and photos), directly from your device to your Google Drive, over an encrypted connection (HTTPS). Nothing goes through a server of the developer, who receives neither your data nor your account.</li>
+    <li><strong>What the app can see</strong>: the permission requested (<code>drive.file</code>) only lets it create and manage the files it has created itself. It cannot see the rest of your Drive.</li>
+    <li><strong>Account information</strong>: the app reads the account's email address to show it to you. It stays on the device, with the Google Drive settings. On Windows, the lasting authorisation is kept there, encrypted by Windows; on Android, it is handled by Google services.</li>
+    <li><strong>Backups on Drive are not encrypted by MoneyFlow</strong>: anyone who can access your Google account can read them. The PIN is not included.</li>
+    <li><strong>Automatic backup</strong>: off at first. If you turn it on, it runs when the app is opened, daily or weekly. The last 7 automatic backups of the device are kept; older ones go to the Drive bin.</li>
+    <li><strong>Stopping</strong>: “Disconnect” in the app (or “Erase everything”) stops access from this device; your other devices stay connected. To remove MoneyFlow's access on all your devices: the <a href="https://myaccount.google.com/permissions">access page of your Google account</a>, also linked in the app. Files already uploaded stay in your Drive until you delete them.</li>
+    <li>MoneyFlow's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Storage in Drive falls under <a href="https://policies.google.com/privacy">Google's policy</a>.</li>
+  </ul>
+
+  <h2>7. Security</h2>
   <ul>
     <li>The PIN (4 to 6 digits) is never stored as is: only a fingerprint of it, computed with a random salt (PBKDF2), is kept. Repeated attempts are slowed down after several mistakes.</li>
     <li>While a PIN is active, screenshots and the preview in the recent-apps list are blocked.</li>
     <li>The eye icon hides amounts on screen.</li>
-    <li>Android's automatic backup (Google) and device-to-device transfer are disabled for this app: your financial data does not go to your Google account.</li>
+    <li>Android's automatic backup (Google) and device-to-device transfer are disabled for this app: nothing goes to your Google account apart from the backup of section 6, which you set up yourself.</li>
     <li><strong>A limit to know:</strong> the PIN locks access to the app, but the data file itself is not encrypted. On a rooted device, or through a physical extraction, it could be read. Protect your phone with a screen lock.</li>
   </ul>
 
-  <h2>7. Retention and deletion</h2>
+  <h2>8. Retention and deletion</h2>
   <ul>
     <li>Your data stays on the device until you delete it.</li>
     <li><strong>Erase everything</strong>: in Settings, the “Erase everything” action deletes the data, the photos and the settings.</li>
-    <li>Uninstalling the app also deletes its data.</li>
+    <li>On Android, uninstalling the app also deletes its data. On Windows, the data stays in the folder <code>%APPDATA%\ApplicationFlow\MoneyFlow</code> until you delete it.</li>
     <li>A photo removed from a transaction stays 30 days in an internal bin inside the app, then is permanently deleted.</li>
-    <li>Backups and exports you sent elsewhere remain with their recipient: it is up to you to delete them.</li>
+    <li>Backups and exports you sent elsewhere, including to Google Drive, remain there: it is up to you to delete them.</li>
   </ul>
 
-  <h2>8. Your rights</h2>
+  <h2>9. Your rights</h2>
   <p>Because the developer holds none of your data, there is nothing for them to access, correct or erase on
   your behalf: you keep full control directly in the app (edit, export, delete).
   For any question, write to the contact address above.</p>
 
-  <h2>9. Children</h2>
+  <h2>10. Children</h2>
   <p>MoneyFlow is not directed at children and collects no data about anyone, whatever their age.</p>
 
-  <h2>10. Changes</h2>
-  <p>If this policy changes (for example if an online feature is ever added), the new version will be published
-  at this address with a new date, and the app will not handle your data differently without clearly saying so.</p>
+  <h2>11. Changes</h2>
+  <p>If this policy changes (for example if a new online feature is added), the new version will be published
+  at this address with a new date, and the app will not handle your data differently without clearly saying so.
+  Version of December 5, 2026: optional backup to Google Drive added.</p>
 
-  <h2>11. Contact</h2>
+  <h2>12. Contact</h2>
   <p><a href="mailto:tsafackforester@gmail.com">tsafackforester@gmail.com</a></p>
 </article>
 </main>
